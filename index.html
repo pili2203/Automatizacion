@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Calculadora</h1>
+        <form id="calcu-form" name="calcu-form" class="calcu-form">
+            <div class="form-div">
+                <label for="num1">Numero 1</label>
+                <input type="number" name="num1" id="num1" required>
+            </div>
+
+            <div class="form-div">
+                <label for="num2">Numero 2</label>
+                <input type="number" name="num1" id="num2" required>
+            </div>
+
+            <div class="form-div">
+                <label for="operaciones">Seleccione:</label> 
+                <select name="operaciones" id="operaciones">
+                    <option value="seleccion">Seleccionar</option>
+                    <option value="sumar">Suma</option>
+                    <option value="restar">Resta</option>
+                    <option value="multiplicar">Multiplicación</option>
+                    <option value="multiplicar">División</option>
+                </select>
+            </div>
+
+            <div class="form-div">
+                <input type="submit" value="Calcular">
+            </div>
+
+            <div class="form-div">
+                <label for="">Resultado: </label>
+                <input type="text" id="resultado" name="resultado">
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>
